@@ -1,0 +1,592 @@
+{
+ "questions": [
+  {
+   "answer": 1,
+   "choices": [
+    "On-line medical direction, given by radio during the call",
+    "Off-line medical direction",
+    "Direct supervision by the medical director on scene",
+    "Continuous quality improvement"
+   ],
+   "explanation": "Standing orders and protocols are off-line medical direction given in advance, not during the call.",
+   "question": "An EMT treats a patient by following the agency's written standing orders and protocols, without calling anyone first. What type of medical direction is this?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "On-line medical direction",
+    "Off-line medical direction",
+    "A standing order",
+    "Continuous quality improvement"
+   ],
+   "explanation": "An order given directly by radio or phone during the call is on-line medical direction.",
+   "question": "During a call, an EMT radios the hospital and a physician orders a medication dose in real time. What type of medical direction is this?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "An automated external defibrillator",
+    "Continuous quality improvement",
+    "Medical control",
+    "Intravenous therapy"
+   ],
+   "explanation": "Physician instructions that guide field care are medical control.",
+   "question": "An EMT is unsure whether a treatment is allowed and contacts the overseeing physician for instructions before giving it. Who is the EMT using?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Intravenous therapy",
+    "Advanced airway management",
+    "Manual defibrillation with a cardiac monitor",
+    "Automated external defibrillator"
+   ],
+   "explanation": "Use of an AED is a skill taught at every level of prehospital training.",
+   "question": "A first responder, an EMT, and a paramedic all respond to a cardiac arrest at different times, and each one is trained to apply and use the same device. Which device is included at every level of prehospital training?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Stop CPR and re-analyze every 10 seconds until a shock is advised",
+    "Press the shock button anyway, because a pulseless patient always needs a shock",
+    "Resume CPR immediately, starting with chest compressions",
+    "Remove the pads and wait for the paramedic unit before doing anything else"
+   ],
+   "explanation": "No shock advised means the rhythm is not one a shock can fix, so the only treatment that helps is CPR. Stopping compressions to re-analyze or waiting for ALS wastes the minutes the brain has left.",
+   "question": "You are doing compressions on a pulseless man while your partner runs the defibrillator. It analyzes the rhythm and announces, “No shock advised.” The man still has no pulse and is not breathing. What should you do next?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "An automated external defibrillator",
+    "A manual monitor/defibrillator",
+    "A mechanical CPR device",
+    "A 12-lead ECG machine"
+   ],
+   "explanation": "An AED gives voice prompts so trained responders can defibrillate before the ambulance arrives.",
+   "question": "Firefighters arrive before the ambulance at a collapse and start care on a patient with no pulse and no breathing, attaching a defibrillator that talks them through the steps. What device did they attach?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Medical control",
+    "HIPAA enforcement",
+    "Continuous quality improvement",
+    "Off-line medical direction"
+   ],
+   "explanation": "CQI is meant to find areas of improvement and provide remedial training, not punishment.",
+   "question": "A review of run reports shows several EMTs are missing the same assessment step, so the agency schedules extra training on it instead of disciplining them. What process produced this result?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Continuous quality improvement",
+    "On-line medical control",
+    "The Health Insurance Portability and Accountability Act",
+    "Off-line medical direction"
+   ],
+   "explanation": "Regular reviews and audits aimed at improving care are continuous quality improvement.",
+   "question": "Each month, an EMS agency audits charts and response times to spot patterns and fix weak spots in patient care. What is this ongoing review process called?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Discipline, because a missed protocol step should be written up",
+    "Credentialing, because the crew's qualifications need to be re-examined",
+    "Continuous quality improvement, because the review was used to change the system and track whether the change worked",
+    "Medical direction, because the medical director should take over the crew's future calls"
+   ],
+   "explanation": "CQI uses call reviews to find system fixes and then measures whether the fix worked. Writing the crew up is discipline, which punishes the people without changing the system that let the step be missed.",
+   "question": "After a rough call, a supervisor sits down with the crew and goes over the run report. She points out a step that was missed, but instead of writing anyone up, she changes the agency's checklist for that kind of call and plans to check next month's reports to see whether the fix worked. This response is best described as:",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The Emergency Medical Treatment and Labor Act (EMTALA)",
+    "The Health Insurance Portability and Accountability Act (HIPAA)",
+    "The Ryan White CARE Act",
+    "The National EMS Education Standards"
+   ],
+   "explanation": "HIPAA limits who can see a patient's health information and penalizes privacy violations.",
+   "question": "An EMT posts a patient's name and injuries on social media after a crash, and the agency warns this violates a 1996 federal law. Which law is it?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The Freedom of Information Act",
+    "Your agency's continuous quality improvement policy",
+    "The Good Samaritan law",
+    "The Health Insurance Portability and Accountability Act (HIPAA)"
+   ],
+   "explanation": "HIPAA protects patient privacy by restricting release of health care information.",
+   "question": "A reporter calls the station asking for details about a patient you transported, and you refuse to share the patient's medical information. Which federal law supports your refusal?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The Health Insurance Portability and Accountability Act (HIPAA)",
+    "The medical director's standing orders",
+    "Continuous quality improvement policy",
+    "State Good Samaritan statutes"
+   ],
+   "explanation": "HIPAA is the federal law that penalizes improper disclosure of patient information.",
+   "question": "A new EMT is told that sharing a patient's condition with a neighbor who is just curious could result in legal penalties for a privacy violation. Which law sets those penalties?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Oral medication administration",
+    "Intravenous therapy",
+    "Intramuscular injection",
+    "Nebulized medication therapy"
+   ],
+   "explanation": "Intravenous therapy delivers medication or fluids directly into a vein.",
+   "question": "A paramedic starts a line in a patient's arm vein and gives medication through it so it reaches the bloodstream directly. What therapy is being given?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Oral route, by mouth",
+    "Intravenous route",
+    "Intramuscular route, a shot into a muscle",
+    "Sublingual route, under the tongue"
+   ],
+   "explanation": "The IV route puts fluids and medication straight into the bloodstream, so it works fastest and the rate can be controlled. Oral is out because the patient cannot swallow, and IM or sublingual routes cannot deliver fluids.",
+   "question": "Your AEMT partner is caring for a patient who is vomiting, cannot swallow, and needs fluids and a medication that must start working within minutes. Which route should she use?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Ventilating the patient with a bag-mask device",
+    "Applying the AED and analyzing the rhythm",
+    "Starting an IV line and giving IV medications",
+    "Helping the patient take his prescribed nitroglycerin"
+   ],
+   "explanation": "IV therapy is an AEMT/paramedic-level skill, not an EMT skill. AED use, bag-mask ventilation, and assisting with prescribed medications are all inside EMT practice.",
+   "question": "Your paramedic partner is busy managing the airway and asks which tasks you, the EMT, can take off her hands. Which one is OUTSIDE your scope of practice?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The shift supervisor",
+    "The medical director",
+    "The continuous quality improvement committee",
+    "The receiving hospital's administrator"
+   ],
+   "explanation": "A medical director may expand an EMT's scope of practice only after proper training and state approval.",
+   "question": "An agency wants its EMTs to perform a new skill. It can only be added after the EMTs complete proper training and the state gives approval. Who may expand the EMTs' scope of practice this way?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The patient's spouse",
+    "The receiving nurse",
+    "The medical director",
+    "The fire chief"
+   ],
+   "explanation": "An EMT gives aspirin for chest pain based on medical director approval.",
+   "question": "An EMT gives aspirin to a patient with chest pain, following authorization granted in advance for that treatment. Whose approval authorizes the EMT to give the aspirin?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Medical director",
+    "Dispatch supervisor",
+    "Lead paramedic",
+    "Hospital billing director"
+   ],
+   "explanation": "The medical director is the physician who authorizes EMTs to provide medical care in the field.",
+   "question": "Before an EMT crew can follow new treatment protocols, a physician reviews and signs off on them for the service. Which role is that physician filling?",
+   "source": "Quiz-Style Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "On-line medical control",
+    "Continuous quality improvement",
+    "HIPAA",
+    "Off-line medical control"
+   ],
+   "explanation": "Written protocols are off-line medical control, and the DC crews did not follow them.",
+   "question": "In 2006, Washington DC crews found an assaulted man on a sidewalk, assumed he was drunk, recorded no vital signs, and took him to a more distant hospital instead of the closest facility their protocol required; he died of a head injury. The failure to follow the agency's written protocols on assessment, documentation, and destination is best described as a failure of:",
+   "source": "Case Studies — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "AEDs are effective only in the hands of paramedics",
+    "Survival rises when the first shock is given within minutes of collapse",
+    "Ventricular fibrillation cannot be corrected by defibrillation",
+    "Security officers should replace EMS at public venues"
+   ],
+   "explanation": "The casino study is landmark proof that time to first shock drives survival, and that trained non-medical responders with AEDs save lives.",
+   "question": "In a 2000 study, casino security officers were trained to use AEDs placed so a shock could be given within 3 minutes of collapse. Of patients in ventricular fibrillation, 74% survived when the first shock came within 3 minutes, versus 49% when it came later. What does this case show most directly?",
+   "source": "Case Studies — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "An on-line medical control system",
+    "A HIPAA enforcement mechanism",
+    "A continuous quality improvement tool",
+    "A standing-order protocol"
+   ],
+   "explanation": "CARES is an external data registry, a core CQI tool that exposed a dispatch delay no one had measured.",
+   "question": "Atlanta's CARES registry linked 911, EMS, and hospital data and revealed that each 911 call passed through police and a county dispatcher before reaching EMS. After the process changed, the average time from 911 call to ambulance dispatch fell from 107 to 43 seconds. CARES served Atlanta EMS as what kind of tool?",
+   "source": "Case Studies — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "His comments disclosed protected health information, even without a name or face",
+    "Posting scene photos is a federal crime in every case",
+    "The patient had refused transport to the hospital",
+    "The forum charged a fee for access"
+   ],
+   "explanation": "A patient's condition and location can be protected health information even when no name or face is shown.",
+   "question": "In 2006, a Missouri EMT posted photos from an ATV-crash call on a public web forum and commented that the patient 'is in rehab.' The patient was not identifiable in the photos, yet the EMT was fired. Why?",
+   "source": "Case Studies — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Medical director",
+    "Medical control",
+    "Continuous quality improvement",
+    "Intravenous therapy"
+   ],
+   "explanation": "Medical control is the physician direction of field care, given online by radio or phone or offline through protocols.",
+   "question": "Which term is defined as: physician instructions given directly by radio or cell phone (online/direct) or indirectly by protocol/guidelines (offline/indirect), as authorized by the medical director of the service program?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "In off-line medical direction, because the written protocol was missing",
+    "In the CQI process, because the call had not been reviewed yet",
+    "In the on-line medical control exchange, because verbal orders must be repeated back and confirmed",
+    "In credentialing, because the EMT was never approved to give medications"
+   ],
+   "explanation": "Medical control is the physician direction an EMT works under, and on-line orders given by radio only work safely when the EMT repeats them back. The protocol, the review process, and the EMT's credentials were not the problem here.",
+   "question": "An EMT radios the hospital for a medication order. A physician gives the order, but the EMT does not repeat it back, and the wrong dose is drawn up. The error is caught before the drug is given. Where did the breakdown occur?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "A termination-of-resuscitation order is only as reliable as the accurate, complete findings the crew reports to the physician",
+    "Physicians should never give orders by phone",
+    "Crews may stop CPR whenever they believe a patient is dead",
+    "Online medical control removes the crew's responsibility for patient assessment"
+   ],
+   "explanation": "Ending resuscitation required a physician's order, and that order depended on an accurate crew report — the core of online medical control.",
+   "question": "In Southfield, Michigan in 2020, a physician declared Timesha Beauchamp dead by phone based on a crew's report; she was later found breathing at a funeral home, and regulators found the paramedic had stopped CPR early and reported inaccurate vitals. What does this case show about online medical control?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "medical control",
+   "topic_n": 1
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Put it on the patient's back instead",
+    "Move it to the left side of the chest, below the armpit",
+    "Leave it there, because the center of the chest is the correct spot",
+    "Place it directly on top of the first pad"
+   ],
+   "explanation": "AED pads go on the upper right chest and the left side below the armpit, so the shock travels through the heart. A pad over the breastbone puts the current path in the wrong place.",
+   "question": "Your partner has placed one defibrillator pad on a pulseless patient's upper right chest, but she is about to stick the second pad in the middle of the chest, over the breastbone. What should you tell her?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The oxygen flow must be turned up to 15 liters per minute first",
+    "A second set of pads must be applied to the chest",
+    "The patient's pulse must be checked for a full minute first",
+    "Everyone must be clear of the patient, with nobody touching him"
+   ],
+   "explanation": "A shock delivered while someone is touching the patient can injure that person and steal energy from the shock. Clearing the patient comes before the button is pressed; extra pads and a long pulse check only delay the shock.",
+   "question": "The defibrillator advises a shock for a pulseless patient. A bystander is still holding the patient's shoulder, and your partner is leaning over the patient's head adjusting the oxygen. What must happen before anyone presses the shock button?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Defibrillation works only after hospital arrival",
+    "Immediate CPR and early defibrillation — the early links of the chain of survival — drive survival",
+    "An AED should be applied only after ALS providers arrive",
+    "A single shock guarantees a full recovery"
+   ],
+   "explanation": "Hamlin's case is a textbook chain of survival: quick recognition, immediate CPR, and early defibrillation, which UC Health credited for his recovery.",
+   "question": "When Buffalo Bills safety Damar Hamlin collapsed in cardiac arrest during a 2023 game in Cincinnati, trainers reached him within seconds, started CPR, and applied an AED; he needed one shock on the field and recovered with intact neurologic function. Which lesson does this case best illustrate?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The agency bought newer equipment for the ambulances",
+    "One supervisor counseled the crew with the worst record",
+    "The medical director signed the new protocol",
+    "It reviews the whole system, changes practice based on the data, and keeps measuring the result"
+   ],
+   "explanation": "CQI is a cycle: review the whole system, change what the data points to, then measure again. A signature, new gear, or counseling one crew does not close that loop.",
+   "question": "A year of run reports shows that crews across the whole agency keep missing the same assessment step. The agency rewrites its protocol, retrains every crew, and keeps tracking the numbers to see whether the miss rate drops. What makes this continuous quality improvement rather than a one-time fix?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Quality control",
+    "Credentialing",
+    "On-line medical control",
+    "Continuous quality improvement"
+   ],
+   "explanation": "Reviewing the whole system over time to find patterns and improve outcomes is CQI. Checking one provider's single call against the standard is quality control, which is the other review described.",
+   "question": "Two reviews happen in the same week. In one, the medical director pulls a single crew's chart from last night to check that one call against the standard. In the other, a committee starts a six-month review of every cardiac arrest call in the system, looking for patterns to fix. The committee's system-wide review is an example of:",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Online medical control",
+    "The CQI cycle: measure outcomes, feed them back, change practice, and re-measure",
+    "A HIPAA enforcement action",
+    "Public-access defibrillation"
+   ],
+   "explanation": "King County's program is the classic CQI cycle — measure, feed back, change practice, re-measure — and survival rose as a result.",
+   "question": "Seattle/King County's Medic One system tracks every cardiac arrest and gives crews case-by-case feedback; after reviews exposed long CPR pauses, protocols changed in 2005 to limit pauses and about 2,500 EMTs were retrained, and witnessed-VF survival climbed from about 33% to over 50%. This is an example of what?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Health Insurance Portability and Accountability Act (HIPAA)",
+    "Medical control",
+    "Automated external defibrillator",
+    "Continuous quality improvement"
+   ],
+   "explanation": "HIPAA, passed in 1996, limits access to patients' health care information and penalizes privacy violations.",
+   "question": "Which term is defined as: federal legislation passed in 1996 whose main effect in EMS is limiting the availability of patients' health care information and penalizing violations of patient privacy?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Share the full story, because immediate family always has a right to know",
+    "Tell him her diagnosis but leave out the treatment details",
+    "Give him the run report number so he can look the call up himself",
+    "Decline to share her medical information, because she has not authorized its release"
+   ],
+   "explanation": "HIPAA protects a patient's health information, and an alert patient who has not authorized release keeps that protection even against family. Sharing part of the information, or a way to look it up, is still a disclosure.",
+   "question": "After a call, the patient's adult son phones the station and asks how his mother is doing. She is alert, and she has told the crew she does not want her information shared. What should you do?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Keep laptops unencrypted so data can be recovered if lost",
+    "Secure ePCR tablets and laptops before the ambulance moves, and report a missing device right away",
+    "Store patient data only on personal devices",
+    "Wait until the end of the shift to report a lost device"
+   ],
+   "explanation": "The lost-laptop case turned on unsecured devices; crews should secure ePCR devices before moving and report a loss immediately so the breach process can start.",
+   "question": "In Carroll County, Georgia, an unencrypted ambulance laptop holding the protected health information of about 500 patients fell off a unit's back bumper and was never recovered; the agency paid HHS $65,000 and agreed to encrypt all its computers. What should EMTs do to prevent this kind of HIPAA breach?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Oral",
+    "Intravenous",
+    "Intramuscular",
+    "Nebulized"
+   ],
+   "explanation": "Only the IV route delivers a drug straight into the bloodstream at a rate that can be adjusted as the patient changes. IM and oral routes absorb too slowly and unevenly, and a nebulizer only treats the lungs.",
+   "question": "En route to the hospital, your AEMT partner says the next medication has to start working almost immediately and keep working at a steady rate she can adjust minute by minute. A shot into the muscle or a pill will not do. Which route is she choosing?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "It is the only route any provider is allowed to use for emergency drugs",
+    "It puts the drug directly into the bloodstream, giving the fastest and most controllable effect",
+    "It keeps working even after the patient's circulation has stopped",
+    "It removes the need to confirm the drug's dose and concentration"
+   ],
+   "explanation": "IV therapy delivers medication straight into the circulation, so onset is fast and the dose can be titrated. Dose and concentration still have to be confirmed, and no route works once circulation has stopped.",
+   "question": "Your paramedic partner has just placed a line in a deteriorating patient's arm and is giving the next drug through it instead of as a shot in the muscle or by mouth. Why is that route the right choice for this patient?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Always give large IV fluid volumes before transport",
+    "Do not delay transport of penetrating trauma to start IVs; control bleeding and follow protocol fluid targets",
+    "Never establish IV access in trauma patients",
+    "IV fluids should replace rapid transport to a trauma center"
+   ],
+   "explanation": "The Houston trial showed more IV fluid is not always better; it shifted trauma care toward not delaying transport and toward permissive hypotension.",
+   "question": "In a 1994 Houston trial of 598 penetrating-trauma patients with low blood pressure, patients who received IV access but no fluids until the operating room survived to discharge at 70%, versus 62% for patients given immediate IV fluids. What practice change did this support?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Nebulizer and IV doses of epinephrine are interchangeable",
+    "Concentration does not matter if the drug is correct",
+    "Epinephrine should never be carried on an ambulance",
+    "Know IM epinephrine (1 mg/mL) from IV epinephrine (0.1 mg/mL), and read the label aloud to confirm drug, concentration, dose, and route"
+   ],
+   "explanation": "A wrong concentration given by the wrong route through an IV is a classic dangerous error; confirming drug, concentration, dose, and route prevents it.",
+   "question": "In a 2020 Australian case, paramedics drew up 5 mg of 1:1,000 epinephrine intended for nebulization, but it was given intravenously by mistake, causing a racing heart, severe headache, and heart muscle injury. What error-prevention lesson does this case teach?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Medical control",
+    "Medical director",
+    "Health Insurance Portability and Accountability Act (HIPAA)",
+    "Continuous quality improvement"
+   ],
+   "explanation": "The medical director is the physician who authorizes or delegates to EMTs the authority to provide medical care in the field.",
+   "question": "Which term is defined as: the physician who authorizes or delegates to the EMT the authority to provide medical care in the field?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The receiving hospital extends its medical license to any crew that transports patients there",
+    "Her national certification is itself a license to practice medicine in the field",
+    "She practices under the medical director's delegated authority, through the protocols and standing orders he signed",
+    "Her agency's operating certificate gives each of its EMTs independent authority to treat"
+   ],
+   "explanation": "EMTs do not practice medicine independently. A physician medical director delegates his medical authority to them through written protocols and standing orders — that delegation is what makes field treatment legal. Certification only records that she passed an exam, a hospital's license covers its own facility, and an agency's operating certificate authorizes the service to run, not the EMT to practice medicine.",
+   "question": "During a quality review, a new EMT is asked how she can legally give medications and perform treatments in the field when she holds no medical license of her own. Which explanation is correct?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Medical directors are optional for small services",
+    "Without a medical director there is no legal authority to practice, so protocol compliance protects the service itself",
+    "A service can keep running indefinitely on standing orders alone",
+    "Protocol disputes have no effect on patient care"
+   ],
+   "explanation": "No medical director means no legal authority to practice; Eagle Point's protocol dispute became a service outage.",
+   "question": "In February 2023, the medical director of the Town of Eagle Point, Wisconsin EMS service resigned after complaining that providers were not following protocol; because state law requires a licensed medical director, the town had to suspend its EMS service until a new one was found. What does this case demonstrate?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "It shows a physician setting training standards, authorizing skills, and reviewing care — the origin of the medical director role",
+    "It shows the first use of an AED by bystanders",
+    "It shows a HIPAA enforcement action against a hospital",
+    "It shows why IV fluids should be delayed in trauma"
+   ],
+   "explanation": "Cobb's role — setting training standards, authorizing advanced skills, and reviewing care — is the origin of the medical director role in EMS.",
+   "question": "Seattle's Medic One program began after cardiologist Dr. Leonard Cobb set the training standard for firefighters in 1969, authorized advanced skills, and reviewed care from the first patient onward; the first paramedic class answered its first call in 1970. Why is this case tied to the medical director topic?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "medical director",
+   "topic_n": 6
+  }
+ ]
+}

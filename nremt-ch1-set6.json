@@ -1,0 +1,592 @@
+{
+ "questions": [
+  {
+   "answer": 1,
+   "choices": [
+    "The medical director's office",
+    "The human resources department",
+    "The quality improvement committee",
+    "The state office of EMS"
+   ],
+   "explanation": "Pay, career progression, and EMT well-being are the human resources department's job, not the medical director's.",
+   "question": "An EMT asks who handles her pay raise, her promotion path, and the agency wellness program. Which department is that?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The medication error goes to medical direction; the pay complaint and the promotion question go to the human resources department",
+    "The medication error goes to the human resources department; the pay complaint and the promotion question go to medical direction",
+    "All three matters go to medical direction, because they all grew out of patient care",
+    "All three matters go to the human resources department, because they all involve the same employee"
+   ],
+   "explanation": "Patient-care decisions, including a medication given outside protocol, belong to medical direction. Pay and career progression — two of the human resources department's three areas, along with EMT well-being — belong to human resources. The fact that one employee raised all three does not pull them into a single office; each matter follows the kind of problem it is.",
+   "question": "During a chart review, a medical director finds that an EMT gave a medication outside protocol. That same week, the EMT files a complaint that his overtime pay was figured wrong and asks how to be considered for a field training officer opening. Which pairing sends each matter to the right office?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The medical director",
+    "The training officer",
+    "The human resources department",
+    "The shift supervisor"
+   ],
+   "explanation": "Career progression and well-being are human resources matters; protocols belong to medical direction.",
+   "question": "A new EMT wants to know who to see about his career ladder and well-being support, not about a patient-care protocol. Who should he see?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "His training officer",
+    "The medical director",
+    "His agency's scheduler",
+    "The individual EMT"
+   ],
+   "explanation": "Obtaining continuing education is the individual EMT's own responsibility, not the training officer's or the medical director's.",
+   "question": "An EMT's certification expires in two months and his continuing education hours are short. Whose responsibility is it to get them done?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "To qualify for a pay step increase",
+    "To replace her initial EMT training",
+    "To satisfy her employer's scheduling requirement",
+    "To maintain, update, and expand her knowledge and skills"
+   ],
+   "explanation": "Maintaining, updating, and expanding knowledge and skills is the stated purpose of continuing education in EMS.",
+   "question": "An EMT takes a new stroke-assessment class so her knowledge stays current and grows. What is the purpose of this education?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Because email reminders transfer responsibility only when the EMT replies to them",
+    "Because the credential belongs to the individual EMT, and getting the continuing education to keep it current is that EMT's own responsibility — offering courses and reminders does not transfer the duty to the agency",
+    "Because the state office of EMS renews the card automatically whenever an agency offers the courses",
+    "Because an agency is never permitted to schedule continuing education for its own EMTs"
+   ],
+   "explanation": "Continuing education is the individual EMT's own responsibility to obtain. His agency did more than it had to — it offered the courses and sent reminders — but providing the opportunity is not the same as carrying the duty. The card lapsed because the credential, and the obligation to maintain it, belong to the EMT himself.",
+   "question": "Two EMTs work for the same agency, which offers every refresher course in-house and emails renewal reminders. One EMT attends and renews on time. The other skips the courses, lets his card lapse, and argues the reminders prove keeping him current was the agency's job. A hearing officer rejects his argument. Why?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Accidental Death and Disability: The Neglected Disease of Modern Society",
+    "Highway Safety Program Standard 11",
+    "The National Scope of Practice Model",
+    "The National EMS Education Standards"
+   ],
+   "explanation": "The 1966 white paper exposed untrained attendants and ill-equipped ambulances and became the founding document of modern EMS. The other choices are later standards and education documents, not the 1966 report.",
+   "question": "Modern EMS in the United States is usually traced back to a single 1966 report by the National Academy of Sciences / National Research Council that exposed how inadequate ambulance care was at the time. What was that report?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "That combat wounds are naturally less deadly than highway crash injuries",
+    "That hospitals were the weakest link and should be rebuilt before ambulances were improved",
+    "That an organized system of trained attendants, equipped transport, and coordinated care saves lives — and that civilians were dying because no such system existed for them",
+    "That military medics should be hired to replace civilian ambulance attendants"
+   ],
+   "explanation": "The report's argument was that the gap was the system, not the injuries: where care was organized — trained people, equipped transport, coordination — patients lived. Civilian ambulance care had none of that structure, which is why the report called for building the same kind of system at home. It never proposed replacing civilian attendants with soldiers, and it indicted prehospital care, not the hospitals, as the missing piece.",
+   "question": "In making its case, the 1966 white paper pointed to wounded soldiers in Vietnam, who were reached by trained medics, moved fast, and treated inside an organized system — and survived at rates civilian crash victims back home did not match. What was the comparison meant to prove?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The report was written in 1973 by the U.S. Department of Transportation",
+    "The report came from the National Academy of Sciences / National Research Council — the medical and scientific establishment — not from the ambulance industry",
+    "Funeral homes never operated ambulance services in the United States",
+    "The report praised ambulance services as well trained and well equipped"
+   ],
+   "explanation": "The authority behind the report was that it came from outside the industry it criticized: the National Academy of Sciences / National Research Council, through its Committees on Trauma and Shock. Funeral homes really did run many ambulance services then, and the report condemned — it did not praise — the state of that care, in 1966, not 1973.",
+   "question": "A classmate tells the class the 1966 report was the ambulance industry's own self-study, written by the funeral-home operators who ran most ambulance services at the time. What is wrong with that account?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A rule-based failure",
+    "An equipment failure",
+    "A knowledge-based failure",
+    "A communication failure"
+   ],
+   "explanation": "The error came from missing knowledge about the drug, not from a broken rule or a slip of the hand.",
+   "question": "An EMT gives the wrong drug because she did not know what that drug does or when it is used. What kind of failure is this?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "A knowledge-based failure",
+    "A rule-based failure",
+    "A skill-based slip",
+    "A documentation error"
+   ],
+   "explanation": "He acted on knowledge he did not have, which is the definition of a knowledge-based failure.",
+   "question": "A provider picks a medication dose from memory, gets it wrong, and review shows he never learned the correct dose range. What kind of failure is this?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A provider deliberately skips a required protocol step",
+    "A provider's gloved hand slips while starting an IV",
+    "A provider gives a drug without knowing its concentration",
+    "A provider's radio fails during a patient report"
+   ],
+   "explanation": "Giving a drug without knowing its concentration means the pertinent knowledge was missing; knowingly breaking a rule is a rule-based problem.",
+   "question": "Which of these errors is a knowledge-based failure?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The receiving hospital",
+    "The American Heart Association",
+    "Her agency's medical director",
+    "The state office of EMS"
+   ],
+   "explanation": "Prehospital care standards and the people who provide that care are typically regulated by the state office of EMS.",
+   "question": "A new EMT asks who sets and enforces the standards for prehospital care and the providers who deliver it in her state. Who is it?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The local hospital board",
+    "The state office of EMS",
+    "The National Registry of EMTs",
+    "The county health department"
+   ],
+   "explanation": "Licensure, certification, and discipline of EMS providers sit with the state EMS authority, not hospitals or national organizations.",
+   "question": "An agency wants to know which office can discipline an EMT's state credential. Which one?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The American College of Surgeons",
+    "Her agency's human resources department",
+    "The state office of EMS",
+    "The U.S. Department of Transportation"
+   ],
+   "explanation": "State EMS offices authorize and regulate training programs, courses, and providers inside their state.",
+   "question": "A course director must get her EMT program and its continuing education courses approved before she can teach. Whose approval does she need?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Proof of immunization against certain communicable diseases",
+    "Sixty college credits",
+    "A commercial driver's license",
+    "Two years of volunteer service"
+   ],
+   "explanation": "Proof of immunization is one of the criteria required to become licensed and employed as an EMT.",
+   "question": "A candidate has passed the EMT course and exam but has no vaccination record to show. Which requirement can still block her from being licensed and employed?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "60 college credits",
+    "The ability to lift 200 pounds",
+    "A bystander CPR card",
+    "Proof of immunization against certain communicable diseases"
+   ],
+   "explanation": "Of those choices, proof of immunization is the textbook criterion for EMT licensure and employment.",
+   "question": "An applicant is offered four possible requirements and must pick the real one. Which is actually required for EMT licensure and employment?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "To bill the student's insurance for the vaccines",
+    "Because proof of immunization is required to become licensed and employed as an EMT",
+    "To decide which students get hospital rotations first",
+    "To complete the student's financial aid file"
+   ],
+   "explanation": "Programs gather immunization proof up front because the credential and the job both depend on it.",
+   "question": "Before clinical rotations, a program collects each student's MMR, varicella, and hepatitis B records or positive titers. Why does it collect them?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "A rule-based failure, because she knowingly violated protocol",
+    "A knowledge-based failure, because she lacked knowledge about the medication",
+    "An equipment failure, because the bags were defective",
+    "A communication failure, because the hospital gave the wrong order"
+   ],
+   "explanation": "The review named a knowledge deficit about the medication and called for education, not punishment.",
+   "question": "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The root-cause review found the provider did not appreciate the concentration she was administering. What type of failure did the review identify?",
+   "source": "Case Studies — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Her agency must cover her shifts until she finishes",
+    "She receives an automatic six-month grace period",
+    "She must stop providing EMT services as of the certification expiration date",
+    "Only her agency is penalized, not the EMT"
+   ],
+   "explanation": "Indiana puts the burden of demonstrating compliance on the individual EMT, who must stop providing EMT services if the requirements are unmet at expiration.",
+   "question": "An Indiana EMT's certification is nearing its two-year expiration and she has not completed the required 40 hours of continuing education. Under the state's instructions, what happens if she does not meet the requirement?",
+   "source": "Case Studies — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The state office of EMS",
+    "The providers' labor union",
+    "The National Registry of EMTs",
+    "A hospital credentialing committee"
+   ],
+   "explanation": "State offices of EMS license, certify, and discipline individual providers and services, and the actions are public record.",
+   "question": "A state EMS office publishes its 2025 enforcement actions: one EMT's credential suspended, one EMR's revoked, and a correction order with a fine issued to an ambulance service. Which body carried out these actions?",
+   "source": "Case Studies — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Medical direction",
+    "Quality improvement",
+    "The state office of EMS",
+    "Human resources, which handles EMT compensation"
+   ],
+   "explanation": "Compensation is one of the human resources department's three areas, and when pay lags, staffing and coverage fail next.",
+   "question": "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which area of responsibility does this problem fall under?",
+   "source": "Case Studies — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "EMT licensure/employment requirements",
+    "Accidental Death and Disability: The Neglected Disease of Modern Society",
+    "human resources department",
+    "Continuing education"
+   ],
+   "explanation": "human resources department: The department that deals with the well-being of the EMT, career progression, and EMT compensation.",
+   "question": "Which term is defined as: The department that deals with the well-being of the EMT, career progression, and EMT compensation.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The dispatch center",
+    "The state office of EMS",
+    "The quality improvement committee",
+    "The human resources department"
+   ],
+   "explanation": "The human resources department deals with the well-being of the EMT, career progression, and EMT compensation. The medical director handles medical care and protocols, not pay or wellness benefits.",
+   "question": "An EMT emails the medical director asking for a raise and for changes to the agency's employee wellness program. The medical director replies that pay and employee well-being are not his office's job. Which department handles them?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The state office; it must extend his card while he catches up",
+    "His partner; partners share responsibility for each other's hours",
+    "His agency; it must pay him for the hours he missed",
+    "The EMT himself; he must complete the continuing education required to renew"
+   ],
+   "explanation": "Continuing education is ongoing education each individual EMT is responsible for obtaining to keep certification. The agency, the state, and his partner cannot carry that responsibility for him.",
+   "question": "An EMT's certification lapses because his refresher hours were never finished. He insists his agency should have scheduled them for him. Who was responsible for getting that education done, and what fixes the lapse?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Continuing education",
+    "Quality control",
+    "Credentialing",
+    "Initial EMT training"
+   ],
+   "explanation": "Continuing education maintains, updates, and expands the knowledge of someone already certified, which is what an update course for a working EMT is. Initial training is what she completed before she was first certified.",
+   "question": "A certified EMT with three years on the job takes a short update course when her state adds a new skill to the EMT scope, so she can learn it and keep her knowledge current. This kind of training is:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Most ambulances were ill-equipped, many were hearses, and attendants had little or no standard training",
+    "Ambulance crews were well trained but badly paid",
+    "Cities had far more ambulances than they could staff",
+    "Hospitals were refusing to receive ambulance patients"
+   ],
+   "explanation": "The 1966 white paper documented that prehospital care was inadequate: vehicles doubled as hearses, equipment was minimal, and there was no standard for attendant training. That exposure is what launched modern EMS reform.",
+   "question": "In 1966, the National Academy of Sciences / National Research Council published a landmark report about trauma deaths in the United States. What did it expose about ambulance services at the time?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Funeral homes took over most ambulance services across the country",
+    "Private ambulance companies were banned by the federal government",
+    "Attendant training requirements were dropped nationwide",
+    "Standards were set for ambulance design, equipment, and attendant training, backed by new federal programs"
+   ],
+   "explanation": "The report's recommendations pushed the federal government to set standards for vehicles, equipment, and training and to fund EMS development. Ambulance care became more regulated afterward, not less.",
+   "question": "The 1966 white paper is credited with starting modern EMS. What changed in American ambulance care as a direct result of its recommendations?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "human resources department",
+    "Accidental Death and Disability: The Neglected Disease of Modern Society",
+    "State office of EMS",
+    "Knowledge-based failure"
+   ],
+   "explanation": "Knowledge-based failure: An error that happens because the provider did not know the pertinent information — for example, giving the wrong drug because she did not know the information about that drug.",
+   "question": "Which term is defined as: An error that happens because the provider did not know the pertinent information — for example, giving the wrong drug because she did not know the information about that drug.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A skill-based slip, because his hands fumbled a familiar task",
+    "An equipment failure",
+    "A knowledge-based failure",
+    "A rule-based failure, because he knowingly broke a rule"
+   ],
+   "explanation": "The oximeter worked exactly as designed — carbon monoxide fools it — and the EMT broke no rule on purpose and fumbled no skill. The gap was in what he knew: he had never learned how carbon monoxide affects oximeter readings, so he reasoned from a number he trusted. An error that comes from not knowing the pertinent information is a knowledge-based failure.",
+   "question": "An EMT treats a patient found in a closed garage with a generator running. The pulse oximeter reads 99%, so the EMT decides the patient does not need oxygen and works at an unhurried pace — unaware that carbon monoxide tricks the oximeter into showing a normal reading, something he was never taught. The patient gets worse. Reviewers classify the error as:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "EMT licensure/employment requirements",
+    "State office of EMS",
+    "human resources department",
+    "Continuing education"
+   ],
+   "explanation": "State office of EMS: The state-level office that typically regulates the standards for prehospital emergency care and the individuals who provide it.",
+   "question": "Which term is defined as: The state-level office that typically regulates the standards for prehospital emergency care and the individuals who provide it.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Her EMT course's sponsoring hospital",
+    "The county health department",
+    "The National Registry of EMTs",
+    "The state office of EMS"
+   ],
+   "explanation": "The National Registry certifies that she passed the national exam — she already holds that card. The credential to actually practice in a state is issued by the state office of EMS, the state-level office that regulates the standards for prehospital care and the individuals who provide it. Until it issues hers, she cannot legally work, no matter what her Registry card says.",
+   "question": "Two friends pass the same national EMT exam on the same day. One starts running calls the next week. The other has her Registry card in hand but is told she still cannot work a shift, because the credential that lets her practice in her state has not been issued yet. Which body issues that credential?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "human resources department",
+    "Knowledge-based failure",
+    "EMT licensure/employment requirements",
+    "State office of EMS"
+   ],
+   "explanation": "EMT licensure/employment requirements: The criteria a person must meet to become licensed and employed as an EMT, which include proof of immunization against certain communicable diseases.",
+   "question": "Which term is defined as: The criteria a person must meet to become licensed and employed as an EMT, which include proof of immunization against certain communicable diseases.",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Because proof of immunization against certain communicable diseases is one of the criteria for becoming licensed and employed as an EMT, and a memory of being vaccinated is not proof — he needs records or a titer showing immunity",
+    "Because the National Registry of EMTs sets the hiring paperwork for every EMS agency",
+    "Because every childhood vaccine expires by adulthood and must be repeated before an EMT can work",
+    "Because an EMT can only be exposed to hepatitis B, so only that one record matters"
+   ],
+   "explanation": "Immunization is not a formality: proof of immunization against certain communicable diseases is one of the stated criteria for EMT licensure and employment. 'Proof' means documentation — a vaccination record or a positive titer — not a recollection. The National Registry certifies exam passage; it does not set agency hiring criteria, and EMTs face more communicable diseases than hepatitis B alone.",
+   "question": "An agency is ready to hire two EMT candidates who both passed the course and the national exam. The first hands over a complete vaccination record and starts. The second says he was 'definitely vaccinated as a kid' but has no records and no lab work, and asks to start shifts while he looks for the paperwork. Why must the agency hold him back?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Continuing education accreditation",
+    "The state office of EMS's enforcement duties",
+    "EMT well-being, one of the human resources department's three areas",
+    "On-line medical control by the medical director"
+   ],
+   "explanation": "EMT well-being is one of the human resources department's three areas (well-being, career progression, compensation); this agency built a dedicated wellness role to own it.",
+   "question": "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which department's area of responsibility does this role carry out?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "It replaces initial EMT training for new hires",
+    "It is only a paperwork requirement for keeping a certification",
+    "It is a disciplinary tool run by the state office of EMS",
+    "It maintains, updates, and expands provider knowledge, and is part of why providers are trusted with a wider scope of practice"
+   ],
+   "explanation": "Continuing education is not paperwork; in King County it is part of why providers are trusted with a wider scope of practice.",
+   "question": "King County's continuing education program was reaccredited through CAPCE, and its Training and Education Section distributed ten new online CE courses for EMTs, paramedics, and telecommunicators. The county credits this ongoing training for letting its paramedics use an extensive array of medications and procedures. What does this show about continuing education?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The first national EMT curriculum",
+    "The Highway Safety Act of 1966",
+    "Accidental Death and Disability: The Neglected Disease of Modern Society, the white paper whose publication originated modern EMS",
+    "The Freedom House Ambulance training standard"
+   ],
+   "explanation": "The 1966 white paper exposed how inadequate prehospital emergency care was; EMS as we know it today originated with its publication.",
+   "question": "A 1966 National Academy of Sciences / National Research Council report found that 52 million accidental injuries in 1965 killed 107,000 people, and that there was no standard for the competence or training of ambulance attendants. What is this document?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "King County Medic One",
+    "Boston EMS",
+    "Freedom House Ambulance",
+    "MIEMSS"
+   ],
+   "explanation": "Freedom House was the white paper era put into practice one year later: trained providers giving real emergency care before the hospital, instead of a ride only.",
+   "question": "In 1967 in Pittsburgh, a new ambulance service trained its crews for 32 weeks and more than 300 hours, covering anatomy, physiology, and CPR. In its first year it made 5,868 runs, and its crews are recognized as the nation's first paramedics. What was this service?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "A failure of the state office of EMS",
+    "A knowledge-based failure: the provider did not know the pertinent information and did not confirm it",
+    "An equipment failure in the syringe",
+    "A documentation failure after the call"
+   ],
+   "explanation": "Before any drug is given, confirm medication, dose, and route out loud with your partner; if you do not know, stop and ask.",
+   "question": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "A state office of EMS, regulating the standards for prehospital care and the individuals who provide it",
+    "A national continuing education accreditor",
+    "A human resources department",
+    "A hospital-based medical control authority"
+   ],
+   "explanation": "MIEMSS is a state office of EMS doing exactly the textbook job: regulating care standards, training, and the individuals who provide care, statewide.",
+   "question": "Maryland's MIEMSS became an independent agency in 1993. It oversees and coordinates the statewide EMS system, licenses and regulates commercial ambulance services, and reviews and approves education programs. What is MIEMSS an example of?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Continuing education hours for recertification",
+    "OSHA's vaccination offer to current employees",
+    "EMT licensure/employment requirements, which include proof of immunization against certain communicable diseases",
+    "State office of EMS disciplinary rules"
+   ],
+   "explanation": "A real Texas EMT pipeline will not move an applicant forward without documented immunization or a titer proving immunity.",
+   "question": "A Texas EMT program run by TEEX requires applicants to submit proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years before the application moves forward. These requirements are part of what?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Employment: hepatitis B protection is treated as part of starting work as an EMT",
+    "A voluntary wellness program benefit",
+    "Continuing education for recertification",
+    "A state EMS office enforcement action"
+   ],
+   "explanation": "Federal workplace law treats hepatitis B protection as part of starting work as an EMT, which is why proof of the series, a titer, or a signed declination follows the EMT into employment.",
+   "question": "Under OSHA's Bloodborne Pathogens standard, employers must offer the hepatitis B vaccination series at no cost to emergency responders within 10 days of initial assignment, and a worker who declines must sign a written declination form. This requirement follows the EMT into what?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33
+  }
+ ]
+}

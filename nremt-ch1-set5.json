@@ -1,0 +1,508 @@
+{
+ "questions": [
+  {
+   "answer": 2,
+   "choices": [
+    "Secondary prevention",
+    "Tertiary prevention",
+    "Primary prevention",
+    "Quality control"
+   ],
+   "explanation": "It acts before any crash occurs, so the injury never happens in the first place.",
+   "question": "A community awareness program visits local high schools to emphasize the dangers of drinking and driving, hoping no crash ever happens. What type of prevention is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Primary prevention",
+    "Continuous quality improvement",
+    "Medical direction",
+    "Secondary prevention"
+   ],
+   "explanation": "Correctly installed seats act before a crash, preventing the injury from occurring.",
+   "question": "Firefighters set up a free child car-seat check and install seats correctly for parents before anyone leaves the parking lot. What type of prevention is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Quality control",
+    "Primary prevention",
+    "Tertiary prevention",
+    "Online medical control"
+   ],
+   "explanation": "Giving out helmets and smoke alarms targets hazards early so injuries and fires are kept from occurring at all.",
+   "question": "A city gives away bicycle helmets and smoke alarms at a health fair and teaches families how to use them. What type of prevention is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "National Registry of EMTs",
+    "Centers for Disease Control and Prevention",
+    "National Association of State EMS Officials",
+    "National Highway Traffic Safety Administration (NHTSA)"
+   ],
+   "explanation": "NHTSA is the federal source for the national EMT training guidelines that states follow.",
+   "question": "A state EMS director confirms a new EMT course meets or exceeds the training guidelines recommended for nearly every state. Which federal agency issued those guidelines?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "National EMS Education Standards",
+    "National EMS Scope of Practice Model",
+    "Americans With Disabilities Act",
+    "National EMS Agenda for the Future"
+   ],
+   "explanation": "The National EMS Scope of Practice Model outlines what skills each EMS provider level may perform.",
+   "question": "An instructor looks up whether an AEMT, rather than an EMT, may start an IV, and finds the answer in an NHTSA document that lists skills by provider level. What document is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "National EMS Core Content",
+    "National EMS Education Standards",
+    "National EMS Scope of Practice Model",
+    "National EMS Research Agenda"
+   ],
+   "explanation": "Assigning skills to provider levels is the Scope of Practice Model's one job. The other documents in that national system do different work: the Core Content defines the body of knowledge EMS practice is built on, the Education Standards spell out what courses must teach, and the Research Agenda sets priorities for EMS research. None of those three decides who may perform a skill.",
+   "question": "In the early 2000s, NHTSA's EMS Education Agenda for the Future laid out a system of national documents, each with its own job. One of them was written to draw the lines between the four provider levels — EMR, EMT, AEMT, and paramedic — by listing the skills each level may perform. Which document is that?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Americans With Disabilities Act",
+    "Health Insurance Portability and Accountability Act",
+    "National EMS Scope of Practice Model",
+    "Occupational Safety and Health Act"
+   ],
+   "explanation": "The ADA protects qualified people with disabilities against discrimination in employment.",
+   "question": "A qualified EMT applicant who uses a wheelchair is refused a job interview solely because of the wheelchair. Which federal law addresses this kind of discrimination?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Health Insurance Portability and Accountability Act",
+    "National EMS Education Standards",
+    "Emergency Medical Treatment and Labor Act",
+    "Americans With Disabilities Act"
+   ],
+   "explanation": "The ADA requires services to be accessible to people with disabilities, including communication access.",
+   "question": "A patient who is deaf asks for a sign-language interpreter at the hospital, and staff arrange one so she can understand her care. Which federal law supports this access?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Health Insurance Portability and Accountability Act",
+    "Americans With Disabilities Act",
+    "Emergency Medical Treatment and Labor Act",
+    "National EMS Scope of Practice Model"
+   ],
+   "explanation": "The ADA protects access for people with disabilities, including use of service animals in public places.",
+   "question": "A man is told his service dog cannot enter a clinic waiting room, even though the dog is trained to assist him. Which federal law is being raised by this complaint?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Continuous quality improvement",
+    "Risk management",
+    "Quality control",
+    "Medical direction"
+   ],
+   "explanation": "The medical director is checking care on an individual call, which is quality control rather than a system-wide review.",
+   "question": "The medical director personally reviews one EMT's patient care report from last night's call to check that the required care standard was met. What is this single-call oversight called?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Continuous quality improvement",
+    "System-wide data audit",
+    "Credentialing review",
+    "Quality control"
+   ],
+   "explanation": "Direct medical director oversight of the standard of care given on one call is quality control.",
+   "question": "After a chest-pain call, the medical director calls the crew in to discuss why a protocol step was missed on that specific run. What process is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Quality control",
+    "Continuous quality improvement",
+    "Benchmarking",
+    "Total quality management"
+   ],
+   "explanation": "Call-by-call oversight by the medical director is quality control, unlike CQI's system-wide review.",
+   "question": "Instead of auditing a year of system-wide data, a medical director spot-checks charts from this week's calls to confirm EMTs met care standards on each call. What is this called?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Emergency Medical Technician",
+    "Paramedic",
+    "Advanced Emergency Medical Technician",
+    "Emergency Medical Responder"
+   ],
+   "explanation": "Cardiac monitoring is an advanced skill assigned to the paramedic level.",
+   "question": "On a chest-pain call, one provider places the patient on a cardiac monitor and starts interpreting the rhythm. Which provider level performs this advanced function?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Emergency Medical Responder",
+    "Emergency Medical Technician",
+    "Paramedic",
+    "Advanced Emergency Medical Technician"
+   ],
+   "explanation": "Endotracheal intubation and emergency pharmacology are paramedic-level advanced skills.",
+   "question": "A patient needs endotracheal intubation and emergency drugs in the field, beyond basic airway and medication help. Which provider level is trained for this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Emergency Medical Technician",
+    "Emergency Medical Responder",
+    "Advanced Emergency Medical Technician",
+    "Paramedic"
+   ],
+   "explanation": "Pharmacologic interventions and advanced treatment skills are functions of the paramedic.",
+   "question": "A crew requests the provider who can give pharmacologic interventions and perform other advanced assessment and treatment skills at the scene. Which provider level should respond?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "They dropped by about 50%",
+    "They rose by about 50%",
+    "They dropped by about 5%",
+    "They doubled"
+   ],
+   "explanation": "Reported Bronx falls dropped 50% from 1973 to 1975 after the education and free window guard program began.",
+   "question": "In the early 1970s, New York City found that window falls were badly injuring and killing young children. Its 'Children Can't Fly' program paired family education with free, easy-to-install window guards, and landlords were later required to install guards where young children lived. What happened to reported Bronx window falls in the program's first years?",
+   "source": "Case Studies — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Naloxone was restricted to paramedics only",
+    "EMTs were barred from giving naloxone",
+    "Naloxone was added to the EMR and EMT levels",
+    "Police departments were required to stop carrying naloxone"
+   ],
+   "explanation": "A 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model.",
+   "question": "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses. What national scope change followed in 2017?",
+   "source": "Case Studies — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "It had to hire every applicant who has diabetes",
+    "It had to assess applicants individually and end pre-offer medical questions",
+    "It had to pay Day $600,000 in damages",
+    "It could bar people with diabetes from paramedic jobs"
+   ],
+   "explanation": "The settlement required the city to assess applicants individually and ended its pre-offer medical questions.",
+   "question": "Michael Day, a firefighter/paramedic with well-controlled insulin-dependent diabetes, was North Kansas City's top-ranked applicant, but the city withdrew his preliminary job offer after learning of his diabetes. What did the 2001 ADA settlement require of the city?",
+   "source": "Case Studies — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The crew had followed protocol exactly",
+    "The trip record was completely accurate",
+    "The patient survived because of the crew's care",
+    "The agency had no effective quality assurance program"
+   ],
+   "explanation": "The state found widespread problems, including no effective QA program, which let poor care and false documentation go uncaught.",
+   "question": "In Worcester, Massachusetts in 2008, paramedics walked a severe chest-pain patient down three flights of stairs against state protocol, and their trip record falsely claimed a stair chair was used; the patient died at the hospital. What did the state find about the agency's oversight?",
+   "source": "Case Studies — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Secondary prevention",
+    "Quality control",
+    "Primary prevention",
+    "National EMS Scope of Practice Model"
+   ],
+   "explanation": "The deck defines primary prevention as efforts to prevent an injury or illness from ever occurring.",
+   "question": "Which term is defined as: \"Efforts to prevent an injury or illness from ever occurring\"?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Primary prevention",
+    "Secondary prevention",
+    "Tertiary prevention",
+    "Quality control"
+   ],
+   "explanation": "The vaccine works before any illness exists: it builds immunity in a healthy provider so hepatitis B never takes hold, which means acting to keep a disease from ever occurring — primary prevention. Secondary prevention would be finding a problem early, such as testing a provider after a needle stick. Tertiary prevention is treatment and rehabilitation after a disease has already caused harm. Quality control concerns reviewing care that was given, not preventing disease.",
+   "question": "Federal OSHA rules require your agency to offer every new EMT the hepatitis B vaccine series, free, within her first days in a job where she can be exposed to patients' blood — so her body builds its protection before the virus ever gets a chance. Offering the vaccine this way is an example of:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "It guarantees a faster EMS response to drowning calls",
+    "It trains bystanders to rescue children already in the water",
+    "It documents drowning incidents for later chart review",
+    "A physical barrier stops the drowning from ever happening"
+   ],
+   "explanation": "The deck's connection is that a physical barrier prevents the drowning from occurring at all.",
+   "question": "Florida law requires new residential pools to have a safety feature such as a four-foot isolation fence with self-closing, self-latching gates, and a Cochrane review found fenced pools had about 73% lower drowning risk. How does pool fencing illustrate primary prevention?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The National EMS Education Standards",
+    "The Americans With Disabilities Act",
+    "The National EMS Scope of Practice Model",
+    "The National EMS Agenda for the Future"
+   ],
+   "explanation": "The vision document the speaker described first is the National EMS Agenda for the Future — it describes where EMS should head, but it assigns no skills to anyone. The document that actually divides skills among the four provider levels is the Scope of Practice Model. The Education Standards govern what courses teach, and the Americans With Disabilities Act is a civil-rights law, not an EMS practice document.",
+   "question": "A conference speaker holds up two NHTSA-era documents. The first, from the 1990s, paints a vision of what EMS should become over the coming generation. The second does the concrete, present-day work of assigning each skill to the level that may perform it — EMR, EMT, AEMT, or paramedic. The second document is:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The National EMS Education Standards, which spell out what a course must teach",
+    "The agency's own protocol book",
+    "The Americans With Disabilities Act",
+    "The National EMS Scope of Practice Model"
+   ],
+   "explanation": "What a course must teach and what a provider may do are two different questions with two different documents. The Education Standards answer the dean's first question — course content. The Scope of Practice Model answers the second, because it is the document that assigns skills to each provider level. A local protocol book only reflects one agency's rules inside that scope, and the Americans With Disabilities Act covers disability rights, not clinical skills.",
+   "question": "A college is starting an AEMT program, and the dean asks two different questions. First: what must the course teach? Second: once they graduate, which skills will those AEMTs actually be allowed to perform? The second question is answered by:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "States adapt the national model, and your legal scope is your state's scope",
+    "The national model is federal law that states may not change",
+    "Medical directors may expand a provider's scope beyond the state board's",
+    "The model fixes EMT skills permanently with no updates"
+   ],
+   "explanation": "The deck's lesson is that your legal scope is your state's scope, which may differ from the national model.",
+   "question": "In 2025, Ohio's EMS board expanded several provider skills, using the national model as its floor; Ohio medical directors may limit the board's scope but never exceed it. What does Ohio's approach show about the National EMS Scope of Practice Model?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "National EMS Scope of Practice Model",
+    "Quality control",
+    "Primary prevention",
+    "Americans With Disabilities Act"
+   ],
+   "explanation": "The deck defines the Americans With Disabilities Act as comprehensive legislation protecting people with disabilities against discrimination.",
+   "question": "Which term is defined as: \"Comprehensive legislation that is designed to protect people with disabilities against discrimination\"?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Leave the interpreter behind and sort out communication when a family member reaches the hospital",
+    "Make sure the patient can communicate effectively, using the interpreter or another aid, and notify the hospital in advance",
+    "Refuse the transport until the patient provides her own interpreter",
+    "Rely only on handwritten notes, even though the patient says they do not work well for her"
+   ],
+   "explanation": "The ADA protects people with disabilities against discrimination, and for a deaf patient that means effective communication during care, not being cut off from it. Leaving the interpreter behind or refusing transport denies her equal access to care.",
+   "question": "Your patient is deaf and communicates through a sign-language interpreter who is on scene with her. Your partner suggests leaving the interpreter behind to save room in the ambulance. What should you do?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Transport without communicating until a family member arrives",
+    "Communicate effectively, using aids or interpreters and alerting the hospital in advance",
+    "Refuse transport until the patient provides an interpreter",
+    "Document the call without notifying the receiving hospital"
+   ],
+   "explanation": "The deck states that under the ADA, EMS must communicate effectively with patients with disabilities and alert the hospital.",
+   "question": "In Kent, Washington, a Tri-Med Ambulance crew transported a deaf patient with no communication aids and never told the hospital the patient needed communication services; the 2022 settlement required aids and video remote interpreting in every emergency ambulance. Under the ADA, what must EMS do for such a patient?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "They may always be refused when space is tight",
+    "They must be left at the scene for animal control",
+    "They generally must be allowed unless they interfere with treatment",
+    "They are allowed only if the patient is blind"
+   ],
+   "explanation": "The deck states service animals generally must be allowed unless they interfere with treatment.",
+   "question": "Hardin County EMS in Kentucky allegedly refused a patient's service dog in the ambulance twice; its 2018 settlement required ADA training for staff, including how to accommodate service animals. What is the general rule for service animals?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Quality control",
+    "Primary prevention",
+    "Americans With Disabilities Act",
+    "Paramedic"
+   ],
+   "explanation": "The deck defines quality control as the medical director's oversight ensuring care standards are met on each call.",
+   "question": "Which term is defined as: \"Oversight by the medical director to ensure the appropriate medical care standards are met by EMTs on each call\"?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Credentialing",
+    "Benchmarking",
+    "Quality control",
+    "Continuous quality improvement"
+   ],
+   "explanation": "Quality control is oversight of the care given on individual calls: the medical director reviews a specific provider's reports, checks them against the standard, and corrects that provider. Continuous quality improvement — the label he used — is the system-wide side, collecting data from all crews over time to improve the whole system. Nothing in his description compares the agency with outside systems (benchmarking) or verifies a provider's qualifications to practice (credentialing).",
+   "question": "At a staff meeting, the medical director describes his month: 'I personally reviewed the patient care reports from one EMT's calls, checked each one against our protocols, and sat down with him about the two calls where his care fell short.' He calls this the department's continuous quality improvement. His label is wrong — the activity he described is actually an example of:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "It is the medical director's strongest tool for enforcing care standards",
+    "It replaces the need for chart review and remediation",
+    "It is decided by a vote of the provider's coworkers",
+    "It applies only to providers who volunteer to give up credentials"
+   ],
+   "explanation": "The deck calls removing a credential the medical director's strongest quality-control tool.",
+   "question": "In Austin, Texas, medical director Dr. Paul Hinchey had decredentialed six field providers by 2015, and a city attorney confirmed the credential decision rested solely with him. Why is decredentialing a quality-control tool?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "quality control",
+   "topic_n": 26
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Quality control",
+    "Paramedic",
+    "Primary prevention",
+    "Americans With Disabilities Act"
+   ],
+   "explanation": "The deck defines a paramedic as the individual with extensive training in advanced life support skills such as intubation and cardiac monitoring.",
+   "question": "Which term is defined as: \"An individual who has extensive training in advanced life support, including endotracheal intubation, emergency pharmacology, cardiac monitoring, and other advanced assessment and treatment skills\"?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Emergency medical dispatcher",
+    "Emergency medical responder",
+    "Medical director",
+    "Paramedic"
+   ],
+   "explanation": "Endotracheal intubation, IV cardiac pharmacology, and rhythm interpretation together are the paramedic's advanced life support skill set — no lower level carries all three, which is why the intercept has to bring that level to the patient. An emergency medical responder provides basic first-response care only. The medical director and the emergency medical dispatcher direct care from off scene; neither rides the intercept to perform these skills.",
+   "question": "Your BLS crew is 35 minutes from the hospital with a man your AED shocked back to a weak pulse. His blood pressure is falling, his breathing is too slow to support him, and keeping his airway open is getting harder. He needs an advanced airway placed into the trachea, IV cardiac medications, and someone who can read the cardiac monitor and act on it during the rest of the transport. You request an intercept with the closest ALS unit. That unit must be staffed at which provider level?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The role began in rural fire departments without any training",
+    "The profession began with community members who received rigorous training",
+    "Paramedics were originally hospital nurses reassigned to ambulances",
+    "The role was created by a federal law in 1967"
+   ],
+   "explanation": "The deck's lesson is that the paramedic profession began with community members who received rigorous training.",
+   "question": "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents, starting with 20 men, as some of the first US paramedics, working with Dr. Peter Safar; its standards became a national training model. What does this case show about the origin of the paramedic role?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Sedative doses do not depend on patient weight",
+    "Ketamine should be given before any weight estimate is made",
+    "Weight-based dosing needs a careful estimate, and patients need monitoring after sedation",
+    "Only physicians may decide sedative doses in the field"
+   ],
+   "explanation": "The deck's lessons are that weight-based dosing needs a careful estimate and patients need monitoring after sedation.",
+   "question": "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?",
+   "source": "Flashcard Case Studies — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27
+  }
+ ]
+}
