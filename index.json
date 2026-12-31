@@ -3698,97 +3698,6 @@
    "title": "AP Government — Practice Exam 3"
   },
   {
-   "category": "AP U.S. History",
-   "chapter": "Practice Tests",
-   "file": "apush-test-1.json",
-   "note": "53 questions",
-   "title": "AP U.S. History — Practice Test 1"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Practice Tests",
-   "file": "apush-test-2.json",
-   "note": "50 questions",
-   "title": "AP U.S. History — Practice Test 2"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Practice Tests",
-   "file": "apush-test-3.json",
-   "note": "49 questions",
-   "title": "AP U.S. History — Practice Test 3"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Practice Tests",
-   "file": "apush-test-4.json",
-   "note": "45 questions",
-   "title": "AP U.S. History — Practice Test 4"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch06.json",
-   "note": "9 questions",
-   "title": "AP U.S. History — Chapter 6 Review: Early Contact with the New World (1491–1607) / Colonization of North America (1607–1754)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch07.json",
-   "note": "11 questions",
-   "title": "AP U.S. History — Chapter 7 Review: Conflict and American Independence (1754–1800)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch08.json",
-   "note": "8 questions",
-   "title": "AP U.S. History — Chapter 8 Review: Beginnings of Modern American Democracy (1800–1848)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch09.json",
-   "note": "10 questions",
-   "title": "AP U.S. History — Chapter 9 Review: Toward the Civil War and Reconstruction (1844–1877)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch10.json",
-   "note": "10 questions",
-   "title": "AP U.S. History — Chapter 10 Review: The Industrial Revolution (1865–1898)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch11.json",
-   "note": "10 questions",
-   "title": "AP U.S. History — Chapter 11 Review: The Early 20th Century (1890–1945)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch12.json",
-   "note": "8 questions",
-   "title": "AP U.S. History — Chapter 12 Review: The Postwar Period and Cold War (1945–1980)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Chapter Reviews",
-   "file": "apush-ch13.json",
-   "note": "8 questions",
-   "title": "AP U.S. History — Chapter 13 Review: Entering into the 21st Century (1980–Present)"
-  },
-  {
-   "category": "AP U.S. History",
-   "chapter": "Drills",
-   "file": "apush-pacing-drill.json",
-   "note": "9 questions",
-   "title": "AP U.S. History — Pacing Drill"
-  },
-  {
    "category": "Pharmacology",
    "chapter": "I — General Principles",
    "draw": 20,
@@ -4889,7 +4798,19 @@
    "title": "Business of Beyoncé",
    "note": "USC Marshall course portal"
   },
-  {"category": "NREMT #2", "chapter": "NREMT #2", "file": "nremt-2.json", "title": "NREMT #2", "note": "NREMT #2 hub portal"},
-  {"category": "paper sizes/ white board size", "chapter": "paper sizes/ white board size", "file": "paper-sizes.json", "title": "paper sizes/ white board size", "note": "US + ISO paper sizes - whiteboard sizes"}
+  {
+   "category": "NREMT #2",
+   "chapter": "NREMT #2",
+   "file": "nremt-2.json",
+   "title": "NREMT #2",
+   "note": "NREMT #2 hub portal"
+  },
+  {
+   "category": "paper sizes/ white board size",
+   "chapter": "paper sizes/ white board size",
+   "file": "paper-sizes.json",
+   "title": "paper sizes/ white board size",
+   "note": "US + ISO paper sizes - whiteboard sizes"
+  }
  ]
 }

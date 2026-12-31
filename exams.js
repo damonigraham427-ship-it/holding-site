@@ -217,13 +217,6 @@ function renderCategories() {
       }));
       return;
     }
-    if (c === 'AP U.S. History') {
-      // AP U.S. History spawned to its own site (Nov 25, 2026); same pattern.
-      wrap.appendChild(navCard(c, 'its own site \u00B7 13 exams', PALETTE[i % PALETTE.length], () => {
-        location.href = 'https://damonigraham427-ship-it.github.io/ap-us-history/';
-      }));
-      return;
-    }
     if (c === 'Pharmacology') {
       // Pharmacology spawned to its own site (Nov 25, 2026); this card is
       // the way into it. Its entries stay in this index so the portals
