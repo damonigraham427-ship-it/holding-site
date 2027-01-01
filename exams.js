@@ -257,14 +257,8 @@ function renderCategories() {
       }));
     }
   });
-  // Cooking portal door (Damoni, Nov 24, 2026): a video portal on its own
-  // site — not an exam category, so it is appended here
-  // rather than driven by the index.
-  wrap.appendChild(navCard('Cooking', 'its own site \u00B7 video portal \u00B7 cooking + vegetarian', '#ea580c', () => {
-    location.href = 'https://damonigraham427-ship-it.github.io/cooking/';
-  }));
   // Houses portal door (Damoni, Nov 24, 2026): house sheets + 3D models on
-  // their own site \u2014 appended beside Cooking, not an exam category.
+  // their own site \u2014 appended here, not an exam category.
   wrap.appendChild(navCard('Houses', 'its own site \u00B7 house sheets + 3D models \u00B7 sq ft verified', '#0f766e', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/houses/';
   }));
