@@ -351,9 +351,6 @@ function renderCategories() {
     wrap.appendChild(navCard('Animal Anatomy', 'its own site \u00B7 empty \u00B7 ready for content', '#386641', () => {
     location.href = 'https://damonigraham427-ship-it.github.io/animal-anatomy/';
   }));
-  wrap.appendChild(navCard('Exam Environment', 'its own site \u00B7 OpenStax US History', '#1d4ed8', () => {
-    location.href = 'https://damonigraham427-ship-it.github.io/exam-environment/';
-  }));
   // Two-page portal layout (Damoni, Nov 30, 2026): portal-pages.js sorts
   // the doors into page 1 / page 2 per his saved arrangement.
   if (window.portalPagesApply) window.portalPagesApply();
